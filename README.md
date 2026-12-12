@@ -3,7 +3,7 @@
 An interactive Spider-Verse fan website where users can explore different dimensions through dynamic character themes, comic-book visuals, and glitch animations.
 
 ## Demo Link:
-_____________________________
+https://suhanapanwar.github.io/spider-verse/
 
 ## Multiverses:
 - Miles Morales
@@ -34,3 +34,7 @@ _____________________________
 1. Clone or download this repository.
 2. Open index.html in your browser.
 3. Choose a dimension and start exploring!
+
+## DISCLAMER:
+
+This is an unofficial, non-commercial fan project. Spider-Man characters and related artwork belong to their respective rights holders.
