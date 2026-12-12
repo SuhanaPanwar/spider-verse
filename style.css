@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    background-color: #121018;
+    color: white;
+    font-family: Impact, sans-serif;
+    background-image: radial-gradient(#ff304f40 1px, transparent 1px);
+    background-size: 8px 8px;
+    overflow-x: hidden;
+
+}
+
+h1 {
+    font-size: 100px;
+    color: #ff304f;
+    text-align: center;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+h1::after {
+    content: attr(data-text);
+    position: absolute;
+    inset: 0;
+    color: cyan;
+    animation: glitch 2s steps(1) infinite;
+}
+
+@keyframes glitch {
+    0%, 15%, 100% {
+        clip-path: inset(100%);
+    }
+
+    92% {
+        clip-path: inset(30% 0 50% 0);
+        transform: translateX(-4px);
+    }
+
+    95% {
+        clip-path: inset(60% 0 20% 0);
+        transform: translateX(4px);
+    }
+
+}
+
+.dimensions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.dimensions button {
+    padding: 15px 25px;
+    background-color: #ff304f;
+    border: 3px solid black;
+    font-family: Impact, sans-serif;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.dimensions button:nth-child(1) {
+    background-color: #ff304f;
+}
+
+.dimensions button:nth-child(2) {
+    background-color: #f5b9df;
+}
+
+.dimensions button:nth-child(3) {
+    background-color: #e8df54;
+}
+
+.dimensions button:nth-child(4) {
+    background-color: #648cdd;
+}
+
+body.miles {
+    background-color: #121018;
+}
+
+body.gwen {
+    background-color: #f8d9ed;
+}
+
+body.hobie {
+    background-color: #d6d34b
+}
+
+body.miguel {
+    background-color: #313f68;
+}
+
+body.gwen h1 {
+    color: #d14d96;
+}
+
+body.hobie h1{
+    color: #171717;
+}
+
+body.miguel h1{
+    color: #2a7abc;
+}
+
+body.gwen {
+    background-image: radial-gradient(#ff00b360 1px, transparent 1px)
+}
+
+body.hobie {
+    background-image: radial-gradient(black 1px, transparent 1px)
+}
+
+body.miguel {
+    background-image: radial-gradient(#3f8aeb60 1px, transparent 1px)
+}
+
+.character-panel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px;
+}
+
+.character-panel img {
+    width: 350px;
+    height: 400px;
+    object-fit: contain;
+    filter: drop-shadow(5px 5px 0px white);
+}
+
+.character-info h2 {
+    font-size: 60px;
+    margin: 0;
+    color: #ff304f;
+    text-shadow: 3px 3px 0px white;
+}
+
+.character-info p {
+    font-size: 25px;
+    margin: 10px 0;
+    color: #ffdb58;
+}
+
+body.gwen .character-info h2 {
+    color: #d14d96;
+}
+
+body.gwen .character-info p {
+    color: #246c91;
+}
+
+body.hobie .character-info h2 {
+    color: #171717;
+}
+
+body.hobie .character-info p {
+    color: #171717;
+}
+
+body.miguel .character-info h2{
+    color: #1e7dd1
+}
+
+body.miguel .character-info p{
+    color: #648cdd
+}
