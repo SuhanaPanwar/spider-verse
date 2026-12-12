@@ -133,6 +133,7 @@ body.miguel {
     object-fit: contain;
     filter: drop-shadow(5px 5px 0px white);
     animation: float 3s ease-in-out infinite;
+    transition: scale 0.3s;
 }
 
 .character-info h2 {
@@ -224,3 +225,5 @@ body.miguel .character-panel {
 .dimensions button:nth-child(5) {
     background-color: #b68cff;
 }
+
+.character-panel img:hover { scale: 1.1; }
