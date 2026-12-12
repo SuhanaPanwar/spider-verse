@@ -1,3 +1,36 @@
-# spider-verse
+# SPIDER-VERSE
 
 An interactive Spider-Verse fan website where users can explore different dimensions through dynamic character themes, comic-book visuals, and glitch animations.
+
+## Demo Link:
+_____________________________
+
+## Multiverses:
+- Miles Morales
+- Gwen Stacy
+- Hobie Brown
+- Miguel O'Hara
+
+## Features:
+
+- Interactive dimension switching
+- Character-specific color palettes
+- Animated glitch effects
+- Comic-book-inspired panels and the comic book dot stuff backgrounds
+- Animated character artwork and descriptions
+- Animated dimension transitions
+- Random dimension generator
+- Hoverable buttons
+- Custom text selection
+
+## Built With:
+
+- HTML
+- CSS
+- JavaScript
+
+## How to Use it?
+
+1. Clone or download this repository.
+2. Open index.html in your browser.
+3. Choose a dimension and start exploring!
