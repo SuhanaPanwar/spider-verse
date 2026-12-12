@@ -22,6 +22,7 @@ https://suhanapanwar.github.io/spider-verse/
 - Random dimension generator
 - Hoverable buttons
 - Custom text selection
+- Hoverable images
 
 ## Built With:
 

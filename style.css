@@ -55,6 +55,7 @@ h1::after {
     font-family: Impact, sans-serif;
     font-size: 22px;
     cursor: pointer;
+    transform: skewX(-10deg);
 }
 
 .dimensions button:nth-child(1) {
@@ -147,6 +148,7 @@ body.miguel {
     font-size: 25px;
     margin: 10px 0;
     color: #ffdb58;
+    text-shadow: 0 0 12px currentColor;
 }
 
 body.gwen .character-info h2 {
