@@ -14,14 +14,17 @@ https://suhanapanwar.github.io/spider-verse/
 ## Features:
 
 - Interactive dimension switching
-- Character-specific color palettes
+- Character-specific color palettes (for almost EVERY feature)
 - Animated glitch effects
-- Comic-book-inspired panels and the comic book dot stuff backgrounds
+- Comicbook inspired panels and the comic book dot stuff backgrounds
 - Animated character artwork and descriptions
 - Animated dimension transitions
 - Random dimension generator
+- Custom Cursor + Favicon
+- Spider-Man: Beyond the Spider-Verse offical trailer embeded through youtube
+- Comic book corner
 - Hoverable buttons
-- Custom text selection
+- Custom text selection based on character
 - Hoverable images
 
 ## Built With:
@@ -38,4 +41,4 @@ https://suhanapanwar.github.io/spider-verse/
 
 ## DISCLAMER:
 
-This is an unofficial, non-commercial fan project. Spider-Man characters and related artwork belong to their respective rights holders.
+This is an unofficial, non-commercial fan project. Spider-Man characters, related artwork, soundtracks, media, and related intellectual property all belong to their respective rights holders.

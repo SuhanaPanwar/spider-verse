@@ -6,12 +6,12 @@ body {
     background-image: radial-gradient(#ff304f40 1px, transparent 1px);
     background-size: 8px 8px;
     overflow-x: hidden;
-
+    cursor: url("assets/cursor.png"), auto;
 }
 
 h1 {
     font-size: 100px;
-    color: #ff304f;
+    color: red;
     text-align: center;
     position: relative;
     margin-bottom: 20px;
@@ -50,7 +50,7 @@ h1::after {
 
 .dimensions button {
     padding: 15px 25px;
-    background-color: #ff304f;
+    background-color: red;
     border: 3px solid black;
     font-family: Impact, sans-serif;
     font-size: 22px;
@@ -59,7 +59,7 @@ h1::after {
 }
 
 .dimensions button:nth-child(1) {
-    background-color: #ff304f;
+    background-color: red;
 }
 
 .dimensions button:nth-child(2) {
@@ -123,7 +123,7 @@ body.miguel {
     max-width: 1000px;
     padding: 25px;
     border: 4px solid white;
-    box-shadow: 10px 10px 10px #ff304f;
+    box-shadow: 10px 10px 10px red;
     background-color: black;
     rotate: -2deg
 }
@@ -140,7 +140,7 @@ body.miguel {
 .character-info h2 {
     font-size: 60px;
     margin: 0;
-    color: #ff304f;
+    color: red;
     text-shadow: 3px 3px 0px white;
 }
 
@@ -216,7 +216,22 @@ body.miguel .character-panel {
 }
 
 ::selection {
-    background: #ff304f;
+    background: red;
+    color:white;
+}
+
+body.gwen ::selection {
+    background: #d14d96;
+    color:white;
+}
+
+body.hobie ::selection {
+    background: black;
+    color: white;
+}
+
+body.miguel ::selection {
+    background: #2a7abc;
     color:white;
 }
 
@@ -229,3 +244,176 @@ body.miguel .character-panel {
 }
 
 .character-panel img:hover { scale: 1.1; }
+
+.video-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.music-player {
+    display: flex;
+    justify-content: center;
+    margin: 40px auto 15px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.music-player iframe {
+    width: 90%;
+    max-width: 900px;
+    height: auto;
+    aspect-ratio: 16/9;
+    border: 4px solid white;
+    box-shadow: 5px 5px red;
+}
+
+body.gwen .music-player iframe {
+    box-shadow: 5px 5px #d14d96;
+}
+
+body.hobie .music-player iframe {
+    box-shadow: 5px 5px black;
+}
+
+body.miguel .music-player iframe {
+    box-shadow: 5px 5px #2a7abc;
+}
+
+body.gwen .video-title {
+    color: #8c2461;
+}
+
+body.hobie .video-title {
+    color: black;
+}
+
+body.miguel .video-title {
+    color: #d7e8ff;
+}
+
+.comic-corner {
+    max-width: 1000px;
+    margin: 45px auto 50px;
+    padding: 20px;
+}
+
+.comic-corner h2 {
+    font-size: 55px;
+    text-align: center;
+    color: #e5dddc;
+    margin-top: 0;
+}
+
+.comic-intro, .famous-comic, .recent-comic {
+    border: 4px solid black;
+    padding: 20px;
+    box-shadow: 6px 6px white;
+    transition: transform 0.3s ease;
+    color:black
+}
+
+.comic-intro {
+    background-color: #c9a08a;
+    transform: rotate(-1deg);
+}
+
+.comic-intro h3 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.comic-intro p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.comic-collection {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.famous-comic {
+    background-color: #d8878d;
+    transform: rotate(1deg);
+}
+
+.recent-comic {
+    background-color:#c0c09c;
+    transform: rotate(-1deg);
+}
+
+.comic-highlights h3 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.comic-highlights p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.comic-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.comic-intro:hover,
+.famous-comic:hover,
+.recent-comic:hover {
+    transform: rotate(0deg) translateY(-5px);
+}
+
+body.gwen .comic-intro {
+    background-color: #e4c7da;
+}
+
+body.gwen .famous-comic {
+    background-color: #d4cee1;
+}
+
+body.gwen .recent-comic {
+    background-color: #c6cfd1;
+}
+
+body.gwen .comic-corner h2 {
+    color: #8c2461;
+}
+
+body.hobie .comic-intro {
+    background-color: #ebe8bf;
+}
+
+body.hobie .famous-comic {
+    background-color: #c6d2af;
+}
+
+body.hobie .recent-comic {
+    background-color: #dbbdb1;
+}
+
+body.hobie .comic-corner h2 {
+    color: black;
+}
+
+body.miguel .comic-intro {
+    background-color: #a4b9db;
+}
+
+body.miguel .famous-comic {
+    background-color: #cebedf;
+}
+
+body.miguel .recent-comic {
+    background-color: #b0c0d7;
+}
+
+body.miguel .comic-corner h2 {
+    color: #d7e8ff;
+}
