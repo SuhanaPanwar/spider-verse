@@ -18,3 +18,16 @@ function changeDimension(character) {
     void panel.offsetWidth;
     panel.classList.add("dimension-enter")
 }
+
+const music = document.getElementById("bg-music");
+const musicBtn = document.getElementById("music-btn");
+
+function toggleMusic() {
+    if (music.paused) {
+        music.play();
+        musicBtn.textContent = "Music: ON";
+    } else {
+        music.pause();
+        musicBtn.textContent = "Music: OFF";
+    }
+}
