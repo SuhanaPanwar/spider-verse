@@ -23,6 +23,7 @@ https://suhanapanwar.github.io/spider-verse/
 - Custom Cursor + Favicon
 - Spider-Man: Beyond the Spider-Verse offical trailer embeded through youtube
 - Comic book corner
+- Background music controllable by color-changing music button
 - Hoverable buttons
 - Custom text selection based on character
 - Hoverable images
