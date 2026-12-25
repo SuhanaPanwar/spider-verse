@@ -7,6 +7,7 @@ body {
     background-size: 8px 8px;
     overflow-x: hidden;
     cursor: url("assets/cursor.png"), auto;
+    transition: background-color 0.5s ease;
 }
 
 h1 {
@@ -56,6 +57,8 @@ h1::after {
     font-size: 22px;
     cursor: pointer;
     transform: skewX(-10deg);
+    position: relative;
+    overflow: hidden;
 }
 
 .dimensions button:nth-child(1) {
@@ -156,7 +159,7 @@ body.gwen .character-info h2 {
 }
 
 body.gwen .character-info p {
-    color: #246c91;
+    color: #d79bcc;
 }
 
 body.hobie .character-info h2 {
@@ -443,4 +446,233 @@ body.hobie #music-btn {
 
 body.miguel #music-btn {
     background-color: #648cdd;
+}
+
+#captcha-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: #121018;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+.captcha-box {
+    background-color: black;
+    border: 4px solid white;
+    box-shadow: 8px 8px red;
+    padding: 35px;
+    text-align: center;
+    width: 85%;
+    max-width: 550px;
+    transform: rotate(-1deg);
+}
+
+.captcha-box h2 {
+    color: red;
+    font-size: 40px;
+    margin-top: 0;
+}
+
+#captcha-question {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+.captcha-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.captcha-buttons button {
+    padding: 15px 25px;
+    border: 3px solid white;
+    font-family: Impact, sans-serif;
+    font-size: 22px;
+}
+
+.captcha-buttons button:nth-child(1) {
+    background-color: #e17070;
+}
+
+.captcha-buttons button:nth-child(2) {
+    background-color: #6ebddc;
+}
+
+.captcha-buttons button:nth-child(3) {
+    background-color: #84e07a;
+}
+
+#captcha-message {
+    color: #ff5555;
+    font-family: Arial, sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 14px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #2e2a2c;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: red;
+    border: 2px solid black;
+}
+
+body.gwen::-webkit-scrollbar-thumb {
+    background-color: #d14d96;
+}
+
+body.hobie::-webkit-scrollbar-thumb {
+    background-color: #e8df54;
+}
+
+body.miguel::-webkit-scrollbar-thumb {
+    background-color: #648cdd;
+}
+
+body.gwen::-webkit-scrollbar-track {
+    background-color: #f1c9e2;
+}
+
+body.hobie::-webkit-scrollbar-track {
+    background-color: #eae37f;
+}
+
+body.miguel::-webkit-scrollbar-track {
+    background-color: #95b3ef;
+}
+
+.dimensions button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent, #ffffffaa, transparent);
+    transform: translateX(-100%);
+    transition: transform 0.5s ease;
+}
+
+.dimensions button:hover::after {
+    transform: translateX(100%)
+}
+
+h1, .character-info h2, .character-info p, .video-title, .comic-corner h2 {
+    transition: color 0.5s ease;
+}
+
+.comic-intro, .famous-comic, .recent-comic {
+    transition: background-color 0.5s ease, transform 0.3s ease;
+}
+
+.character-panel, .music-player iframe {
+    transition: box-shadow 0.5s ease;
+}
+
+.snow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 50;
+}
+
+.snow span {
+    position: absolute;
+    top: -30px;
+    color: white;
+    font-size: 22px;
+    animation: snowfall 6s linear infinite;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.snow span:nth-child(1) { left: 10%; animation-delay: -1s; }
+.snow span:nth-child(2) { left: 25%; animation-delay: -4s; }
+.snow span:nth-child(3) { left: 40%; animation-delay: -2s; }
+.snow span:nth-child(4) { left: 55%; animation-delay: -5s; }
+.snow span:nth-child(5) { left: 75%; animation-delay: -3s; }
+.snow span:nth-child(6) { left: 90%; animation-delay: -6s; }
+
+body.gwen .snow span {
+    color: #d14d96;
+}
+
+body.hobie .snow span {
+    color: black;
+}
+
+body.miguel .snow span {
+    color: #648cdd;
+}
+
+.travel-map {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    color: white;
+}
+
+.travel-map h2 {
+    font-size: 45px;
+}
+
+.travel-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.drop-zone {
+    background-color: black;
+    border: 4px dashed white;
+    padding: 30px;
+    min-height: 80px;
+    font-size: 28px;
+    transition: transform 0.2s ease;
+}
+
+.drop-zone:hover {
+    transform: scale(1.03);
+}
+
+#travel-token {
+    font-family: "Segoe UI Emoji", sans-serif;
+    font-size: 40px;
+    cursor: grab;
+    width: 65px;
+    height: 65px;
+    background-color: white;
+    border: 3px solid black;
+    box-shadow: 4px 4px red;
+    border-radius: 50%;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#travel-token:active {
+    cursor: grabbing;
+}
+
+.miles-zone { border-color:red; }
+.gwen-zone { border-color: #f5b9df; }
+.hobie-zone { border-color:#e8df54; }
+.miguel-zone { border-color:#648cdd; }
+
+body.gwen .travel-map {
+    color: #8c2461;
+}
+
+body.hobie .travel-map {
+    color: black;
 }

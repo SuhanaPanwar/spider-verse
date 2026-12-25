@@ -13,7 +13,10 @@ https://suhanapanwar.github.io/spider-verse/
 
 ## Features:
 
-- Interactive dimension switching
+- Snowflakes Falling Animation
+- Smooth interactive dimension switching through shiny animated buttons or by a spider token users can move around
+- Custom Captcha (for fun) to enter website
+- Custom scroll bar that changes based on selected character
 - Character-specific color palettes (for almost EVERY feature)
 - Animated glitch effects
 - Comicbook inspired panels and the comic book dot stuff backgrounds

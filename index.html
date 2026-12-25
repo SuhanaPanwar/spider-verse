@@ -4,11 +4,42 @@
 
     <head>
         <title>Spider-Verse</title>
+        <meta charset="UTF-8">
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/png" href="assets/favicon.png">
     </head>
 
     <body>
+
+        <div class="snow">
+            <span>❄</span>
+            <span>❅</span>
+            <span>❆</span>
+            <span>❄</span>
+            <span>❅</span>
+            <span>❆</span>
+        </div>
+
+        <div id="captcha-overlay">
+
+            <div class="captcha-box">
+
+                <h2>(WORLD'S BEST) CAPTCHA</h2>
+
+                <p id="captcha-stage">STAGE 1/5</p>
+                <p id="captcha-question">Click BLUE, not the blue button.</p>
+
+                <div class="captcha-buttons">
+                    <button onclick="checkAnswer(0)">BLUE</button>
+                    <button onclick="checkAnswer(1)">RED</button>
+                    <button onclick="checkAnswer(2)">GREEN</button>
+                </div>
+
+                <p id="captcha-message"></p>
+
+            </div>
+
+        </div>
 
         <audio id="bg-music" src="assets/music.mp3" loop></audio>
 
@@ -53,6 +84,24 @@
 
         </div>
 
+        <section class="travel-map">
+
+            <h2>MULTIVERSE TRAVEL</h2>
+            <p>Drag the spider into a dimension!</p>
+
+            <div id="travel-token" draggable="true" ondragstart="dragSpider(event)">🕷️</div>
+
+            <div class="travel-grid">
+
+                <div class="drop-zone miles-zone" ondragover="event.preventDefault()" ondrop="dropDimension(event, 'miles')">EARTH-1610</div>
+                <div class="drop-zone gwen-zone" ondragover="event.preventDefault()" ondrop="dropDimension(event, 'gwen')">EARTH-65</div>
+                <div class="drop-zone hobie-zone" ondragover="event.preventDefault()" ondrop="dropDimension(event, 'hobie')">EARTH-138</div>
+                <div class="drop-zone miguel-zone" ondragover="event.preventDefault()" ondrop="dropDimension(event, 'miguel')">EARTH-928</div>
+
+            </div>
+
+        </section>
+
         <section class="comic-corner">
 
             <h2>THE COMIC CORNER</h2>
@@ -60,7 +109,7 @@
             <div class="comic-intro">
                 <h3>FIRST COMIC APPEARANCE</h3>
                 <p id="first-appearance">Ultimate Fallout #4 (2011)</p>
-                <p id="creators">Brian Michael Bendis and Sara Pichelli</p>
+                <p id="first-creators">Brian Michael Bendis and Sara Pichelli</p>
             </div>
 
             <div class="comic-highlights">
@@ -68,13 +117,13 @@
                 <div class="famous-comic">
                     <h3>ICONIC COMIC</h3>
                     <p id="famous-comic">Ultimate Comics: Spider-Man (2011)</p>
-                    <p id="creators">Brian Michael Bendis</p>
+                    <p id="famous-creators">Brian Michael Bendis</p>
                 </div>
 
                 <div class="recent-comic">
                     <h3>MOST RECENT COMIC</h3>
                     <p id="recent-comic">Miles Morales: Spider-Man #5 (2026)</p>
-                    <p id="creators">Bryan Edward Hill</p>
+                    <p id="recent-creators">Bryan Edward Hill</p>
                 </div>
 
             </div>
