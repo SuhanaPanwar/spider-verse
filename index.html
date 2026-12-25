@@ -3,7 +3,7 @@
 <html>
 
     <head>
-        <title>Spider-Verse</title>
+        <title id="top" data-text="SPIDER-VERSE">Spider-Verse</title>
         <meta charset="UTF-8">
         <link rel="stylesheet" href="style.css">
         <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -63,7 +63,7 @@
             <div class="character-info">
                 <h2 id="character-name">MILES MORALES</h2>
 
-                <div class="dimension-badge">
+                <div class="dimension-badges">
                     <p id="universe" onclick="copyEarth()" title="Click to Copy">EARTH-1610</p>
                     <p id="dimension-clock"></p>
                     <span id="copy-status"></span>
@@ -139,10 +139,43 @@
 
         </section>
 
+        <section class="pfp-wall">
+
+            <h2>PFP WALL</h2>
+            <p>Click any image to download it!</p>
+            
+            <div class="pfp-grid">
+                <img src="assets/miles/pfp1.jpg" alt="Profile Picture One">
+                <img src="assets/miles/pfp2.jpg" alt="Profile Picture Two">
+                <img src="assets/miles/pfp3.jpg" alt="Profile Picture Three">
+                <img src="assets/miles/pfp4.jpg" alt="Profile Picture Four">
+                <img src="assets/miles/pfp5.jpg" alt="Profile Picture Five">
+                <img src="assets/miles/pfp6.jpg" alt="Profile Picture Six">
+            </div>
+
+        </section>
+
         <footer>
             <h2>END OF THIS DIMENSION.</h2>
             <p>Don't worry, there's plenty of places out there.</p>
+            <button class="spider-elevator" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">⬆</button>
         </footer>
+
+        <dialog id="keyboard-sheet">
+
+            <h2>CLASSIFIED COMMANDS</h2>
+            <p>SPIDER-SOCIETY >>> RESTRICTED ACCESS</p>
+
+            <div class="command-list">
+                <kbd>G</kbd> <span>Anti-gravity</span>
+                <kbd>H</kbd> <span>Headache Mode</span>
+                <kbd>M</kbd> <span>Mirror Dimensions</span>
+                <kbd>S</kbd> <span>Toggle Snowfall</span>
+            </div>
+
+            <button onclick="document.getElementById('keyboard-sheet').close()">RETURN TO REALITY</button>
+
+        </dialog>
 
         <script src="script.js"></script>
 

@@ -56,6 +56,11 @@ function changeDimension(character) {
     document.getElementById("universe").textContent = characters[character][1];
     document.getElementById("description").textContent = characters[character][2];
 
+    document.querySelectorAll(".pfp-grid img").forEach((img, index) => {
+        img.src = `assets/${character}/pfp${index + 1}.jpg`;
+        img.alt = `${character} profile picture ${index + 1}`;
+    });
+
     const comic = comics[character];
 
     document.getElementById("first-appearance").textContent = comic.first;
@@ -231,3 +236,56 @@ async function copyEarth() {
         status.textContent = "";
     }, 2000);
 }
+
+document.querySelectorAll(".pfp-grid img").forEach(img => {
+    img.onclick = function() {
+        const link = document.createElement("a");
+        link.href = img.src;
+        link.download = `${currentDimension}-${img.src.split("/").pop()}`;
+        link.click();
+    };
+});
+
+document.addEventListener("keydown", function(event){
+
+    if (event.ctrlKey || event.altKey || event.metaKey || event.repeat) return;
+
+    const panel = document.querySelector(".character-panel");
+    const key = event.key.toLowerCase();
+
+    if (key === "?") {
+        const sheet = document.getElementById("keyboard-sheet");
+
+        if (sheet.open) {
+            sheet.close();
+        } else {
+            sheet.showModal();
+        }
+    }
+
+    if (key === "g") {
+        panel.classList.toggle("anti-gravity")
+    }
+
+    if (key === "h") {
+        panel.animate([
+            { translate: "0px" },
+            { translate: "-10px" },
+            { translate: "10px" },
+            { translate: "0px" }
+        ], {
+            duration: 200,
+            iterations: 5
+        });
+    }
+
+    if (key === "m") {
+        panel.classList.toggle("mirror-mode");
+    }
+
+    if (key === "s") {
+        document.querySelector(".snow")
+            .classList.toggle("no-snow");
+    }
+
+});

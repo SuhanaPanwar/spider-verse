@@ -14,12 +14,13 @@ https://suhanapanwar.github.io/spider-verse/
 ## Features:
 
 - Snowflakes Falling Animation
-- Smooth interactive dimension switching through shiny animated buttons or by a spider token users can move around or by using the keyboard (keys 1-4)
+- Smooth interactive dimension switching through shiny animated buttons or by a spider token users can move around or by using the keyboard keys [1-4], go back to the top with a button in the footer
 - Custom Captcha (for fun) to enter website
 - Dynamic browser tab title
 - Custom scroll bar that changes based on selected character
 - Character-specific color palettes (for almost EVERY feature)
 - Animated glitch effects 
+- Profile Picture Wall for each character with each profile picture downloadable with one click
 - One-click copyable animated dimension badge
 - Comicbook inspired panels and the comic book dot stuff backgrounds
 - Animated character artwork and descriptions
@@ -33,6 +34,7 @@ https://suhanapanwar.github.io/spider-verse/
 - Hoverable buttons
 - Custom text selection based on character
 - Hoverable images with effects
+- Easter Eggs (press [g] to enable anti-gravity on the character panel, press [h] to enable headache mode on the character panel, press [m] to mirror it, press [s] to toggle snowfall, and [?] to toggle the cheat sheet that has all of this)
 
 ## Built With:
 

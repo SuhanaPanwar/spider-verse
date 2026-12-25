@@ -769,3 +769,203 @@ body.miguel footer{
     gap: 20px;
     flex-wrap: wrap;
 }
+
+.pfp-wall {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.pfp-wall h2 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.pfp-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.pfp-grid img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border: 4px solid black;
+    box-sizing: border-box;
+    box-shadow: 6px 6px red;
+    transition: transform 0.3s;
+}
+
+.pfp-grid img:hover {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+body.gwen .pfp-wall h2 {
+    color: #8c2461;
+}
+
+body.hobie .pfp-wall h2 {
+    color: black;
+}
+
+body.miguel .pfp-wall h2 {
+    color: #d7e8ff;
+}
+
+body.gwen .pfp-grid img {
+    box-shadow: 6px 6px #d14d96;
+}
+
+body.hobie .pfp-grid img {
+    box-shadow: 6px 6px black;
+}
+
+body.miguel .pfp-grid img {
+    box-shadow: 6px 6px #648cdd;
+}
+
+.pfp-grid img {
+    cursor: pointer;
+}
+
+.pfp-grid img:active {
+    transform: scale(0.95);
+}
+
+.pfp-wall p {
+    font-family: Arial, sans-serif;
+    color: inherit;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+ body.gwen .pfp-wall p, body.hobie .pfp-wall p {
+    color: black;
+ }
+
+ html {
+    scroll-behavior: smooth;
+ }
+
+ .spider-elevator {
+    display: inline-block;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    border: 3px solid black;
+    border-radius: 50%;
+    padding: 15px;
+    font-size: 30px;
+    text-decoration: none;
+    box-shadow: 4px 4px red;
+    transition: transform 0.3s;
+ }
+
+ .spider-elevator:hover {
+    transform: translateY(-8px)
+ }
+
+ body.gwen .spider-elevator {
+    box-shadow: 4px 4px #d14d96;
+ }
+
+ body.hobie .spider-elevator {
+    box-shadow: 4px 4px black;
+ }
+
+ body.miguel .spider-elevator {
+    box-shadow: 4px 4px #648cdd;
+ }
+
+ .character-panel {
+    transition: rotate 0.6s ease;
+ }
+
+ .character-panel.anti-gravity {
+    rotate: 178deg;
+ }
+
+ .mirror-mode {
+    scale: -1 1;
+ }
+
+ .no-snow {
+    display: none;
+ }
+
+ #keyboard-sheet {
+    background-color: white;
+    color: black;
+    border: 3px solid black;
+    box-shadow: 8px 8px grey;
+    padding: 30px;
+    width: 400px;
+    max-width: 80%;
+ }
+
+ #keyboard-sheet h2 {
+    font-size: 35px;
+    text-align: center;
+    margin: 0;
+ }
+
+ #keyboard-sheet p {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: grey;
+    text-align: center;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #cccccc;
+    padding-bottom: 15px;
+ }
+
+ .command-list {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    gap: 12px;
+    align-items: center;
+    margin: 25px 0;
+    background-color: white;
+    padding: 15px;
+ }
+
+ .command-list kbd {
+    background-color: #dedede;
+    border: 1px solid grey;
+    box-shadow: 0 3px #b5b3b3;
+    border-radius: 4px;
+    padding: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+ }
+
+ .command-list span {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #353434;
+ }
+
+#keyboard-sheet button {
+    width: 100%;
+    background-color: #282727;
+    color: white;
+    border: 2px solid black;
+    font-family: Impact, sans-serif;
+    font-size: 20px;
+    padding: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#keyboard-sheet button:hover {
+    background-color: #555555;
+}
+
+#keyboard-sheet::backdrop {
+    background-color: black;
+    backdrop-filter: blur(3px);
+}
