@@ -19,11 +19,12 @@ https://suhanapanwar.github.io/spider-verse/
 - Dynamic browser tab title
 - Custom scroll bar that changes based on selected character
 - Character-specific color palettes (for almost EVERY feature)
-- Animated glitch effects and one-click copyable animated dimension badge
+- Animated glitch effects 
+- One-click copyable animated dimension badge
 - Comicbook inspired panels and the comic book dot stuff backgrounds
 - Animated character artwork and descriptions
 - Animated dimension transitions
-- Multiverse Clock
+- Multiverse clock that changes time based on the dimension
 - Random dimension generator
 - Custom Cursor + Favicon
 - Spider-Man: Beyond the Spider-Verse offical trailer embeded through youtube
