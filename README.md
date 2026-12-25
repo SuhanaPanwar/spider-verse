@@ -14,14 +14,16 @@ https://suhanapanwar.github.io/spider-verse/
 ## Features:
 
 - Snowflakes Falling Animation
-- Smooth interactive dimension switching through shiny animated buttons or by a spider token users can move around
+- Smooth interactive dimension switching through shiny animated buttons or by a spider token users can move around or by using the keyboard (keys 1-4)
 - Custom Captcha (for fun) to enter website
+- Dynamic browser tab title
 - Custom scroll bar that changes based on selected character
 - Character-specific color palettes (for almost EVERY feature)
-- Animated glitch effects
+- Animated glitch effects and one-click copyable animated dimension badge
 - Comicbook inspired panels and the comic book dot stuff backgrounds
 - Animated character artwork and descriptions
 - Animated dimension transitions
+- Multiverse Clock
 - Random dimension generator
 - Custom Cursor + Favicon
 - Spider-Man: Beyond the Spider-Verse offical trailer embeded through youtube
@@ -29,7 +31,7 @@ https://suhanapanwar.github.io/spider-verse/
 - Background music controllable by color-changing music button
 - Hoverable buttons
 - Custom text selection based on character
-- Hoverable images
+- Hoverable images with effects
 
 ## Built With:
 

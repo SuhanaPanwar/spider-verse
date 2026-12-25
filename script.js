@@ -43,7 +43,12 @@ const comics = {
     }
 };
 
+let currentDimension = "miles";
+
 function changeDimension(character) {
+    currentDimension = character;
+    document.title = characters[character][0] + " | Spider-Verse";
+
     document.body.className = character;
 
     document.getElementById("character-image").src = "assets/" + character + ".png";
@@ -66,6 +71,8 @@ function changeDimension(character) {
     panel.classList.remove("dimension-enter");
     void panel.offsetWidth;
     panel.classList.add("dimension-enter");
+
+    updateClock();
 }
 
 const music = document.getElementById("bg-music");
@@ -138,7 +145,8 @@ function checkAnswer(index) {
     } else {
         currentStage = 0;
 
-        document.getElementById("captcha-message").textContent = "Pay attention and READ!! >:("
+        document.getElementById("captcha-message").textContent =
+            "Pay attention and READ!! >:(";
 
         loadChallenge();
     }
@@ -150,7 +158,76 @@ function dragSpider(event) {
 
 function dropDimension(event, character) {
     event.preventDefault();
+
+    if (event.dataTransfer.getData("text/plain") !== "travel-token") return;
     const token = document.getElementById("travel-token");
     event.currentTarget.appendChild(token);
     changeDimension(character);
+}
+
+document.addEventListener("keydown", function(event) {
+    if (getComputedStyle(document.getElementById("captcha-overlay")).display !== "none") return;
+
+    if (event.ctrlKey || event.altKey || event.metaKey) return;
+
+    const shortcuts = {
+        "1": "miles",
+        "2": "gwen",
+        "3": "hobie",
+        "4": "miguel"
+    };
+
+    if (shortcuts[event.key]) {
+        changeDimension(shortcuts[event.key]);
+    }
+});
+
+document.addEventListener("visibilitychange", function() {
+    if (document.hidden) {
+        document.title = "DIMENSION ABANDONED!?";
+    } else {
+        document.title =
+            characters[currentDimension][0] + " | Spider-Verse";
+    }
+});
+
+function updateClock() {
+    const offsets = {
+        miles: -5,
+        gwen: -3,
+        hobie: 1,
+        miguel: 9
+    };
+
+    const time = new Date(
+        Date.now() + offsets[currentDimension] * 3600000
+    );
+
+    const clock = document.getElementById("dimension-clock");
+
+    if (clock) {
+        clock.textContent = time.toLocaleTimeString("en-US", {
+            timeZone: "UTC",
+            hour12: false
+        });
+    }
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+
+async function copyEarth() {
+    const earth = characters[currentDimension][1];
+    const status = document.getElementById("copy-status");
+
+    try {
+        await navigator.clipboard.writeText(earth);
+        status.textContent = "Copied!";
+    } catch {
+        status.textContent = "Unable to copy.";
+    }
+
+    setTimeout(() => {
+        status.textContent = "";
+    }, 2000);
 }

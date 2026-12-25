@@ -137,7 +137,7 @@ body.miguel {
     object-fit: contain;
     filter: drop-shadow(5px 5px 0px white);
     animation: float 3s ease-in-out infinite;
-    transition: scale 0.3s;
+    transition: scale 0.3s, filter 0.3s;
 }
 
 .character-info h2 {
@@ -150,7 +150,7 @@ body.miguel {
 .character-info p {
     font-size: 25px;
     margin: 10px 0;
-    color: #ffdb58;
+    color: #d87878;
     text-shadow: 0 0 12px currentColor;
 }
 
@@ -246,7 +246,10 @@ body.miguel ::selection {
     background-color: #b68cff;
 }
 
-.character-panel img:hover { scale: 1.1; }
+.character-panel img:hover {
+    scale: 1.1;
+    filter: drop-shadow(-6px 0 red) drop-shadow(6px 0 cyan)
+}
 
 .video-title {
     text-align: center;
@@ -664,10 +667,21 @@ body.miguel .snow span {
     cursor: grabbing;
 }
 
-.miles-zone { border-color:red; }
-.gwen-zone { border-color: #f5b9df; }
-.hobie-zone { border-color:#e8df54; }
-.miguel-zone { border-color:#648cdd; }
+.miles-zone {
+    border-color:red; 
+}
+
+.gwen-zone { 
+    border-color: #f5b9df; 
+}
+
+.hobie-zone { 
+    border-color:#e8df54; 
+}
+
+.miguel-zone { 
+    border-color:#648cdd; 
+}
 
 body.gwen .travel-map {
     color: #8c2461;
@@ -675,4 +689,83 @@ body.gwen .travel-map {
 
 body.hobie .travel-map {
     color: black;
+}
+
+body.hobie .travel-grid {
+    color: white;
+}
+
+body.gwen .travel-grid {
+    color: white;
+}
+
+#universe {
+    display: inline-block;
+    border: 2px solid currentColor;
+    border-radius: 50px;
+    padding: 6px 12px;
+    animation: badgeGlow 2s infinite;
+}
+
+@keyframes badgeGlow {
+    50% {
+        box-shadow: 0 0 15px currentColor;
+    }
+}
+
+footer {
+    background-color: #252428;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-top: 4px solid red;
+}
+
+body.gwen footer {
+    border-color: #d14d96;
+    background-color: #eed1e2;
+    color: black;
+}
+
+body.hobie footer {
+    border-color: #e8df54;
+    background-color: #d3d083;
+    color: black;
+}
+
+body.miguel footer{
+    border-color: #648cdd;
+    background-color: #4f638b;
+    color: black
+}
+
+#dimension-clock, #universe {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    font-family: Impact, sans-serif;
+    font-size: 25px;
+    line-height: 1;
+    padding: 10px 18px;
+    margin: 10px 0;
+    border: 2px solid currentColor;
+    border-radius: 50px;
+    text-shadow: 0 0 12px currentColor;
+    animation: badgeGlow 2s infinite;
+}
+
+#universe {
+    cursor: pointer;
+}
+
+#copy-status {
+    font-family: Arial, sans-serif;
+    font-size: 14px
+}
+
+.dimension-badges {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }

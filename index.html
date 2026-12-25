@@ -62,7 +62,13 @@
 
             <div class="character-info">
                 <h2 id="character-name">MILES MORALES</h2>
-                <p id="universe">EARTH-1610</p>
+
+                <div class="dimension-badge">
+                    <p id="universe" onclick="copyEarth()" title="Click to Copy">EARTH-1610</p>
+                    <p id="dimension-clock"></p>
+                    <span id="copy-status"></span>
+                </div>
+
                 <p id="description">A young Spider-Man from Brooklyn discovering his own path as a hero.</p>
             </div>
 
@@ -132,6 +138,11 @@
             </div>
 
         </section>
+
+        <footer>
+            <h2>END OF THIS DIMENSION.</h2>
+            <p>Don't worry, there's plenty of places out there.</p>
+        </footer>
 
         <script src="script.js"></script>
 
